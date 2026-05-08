@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="3.312" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-05-08T13:35:10" tests="0" file="cypress\e2e\login.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Login" timestamp="2026-05-08T13:35:10" tests="1" time="3.308" failures="0">
+    <testcase name="Login realizar login informando credenciais invalidas" time="1.044" classname="realizar login informando credenciais invalidas">
+    </testcase>
+  </testsuite>
+</testsuites>
